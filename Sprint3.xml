@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Sprint3">
+    <parameter name="browser" value="chrome"/>
+    <test name="E2EScenariosAndCheckOut1">
+        <classes>
+            <class name="Testcases.TC01_Home">
+                <methods>
+                    <include name="testAddtocomparlist"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="E2EScenariosAndCheckOut2">
+        <classes>
+            <class name="Testcases.TC01_Home">
+                <methods>
+                    <include name="testAddtocart"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="E2EScenariosAndCheckOut3">
+        <classes>
+            <class name="Testcases.TC01_Home">
+                <methods>
+                    <include name="validationCheckout"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

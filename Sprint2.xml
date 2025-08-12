@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Sprint2">
+    <parameter name="browser" value="chrome"/>
+    <test name="ActioninHome1">
+        <classes>
+            <class name="Testcases.TC01_Home">
+                <methods>
+                    <include name="changeCurrencyRandomly"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="ActioninHome2">
+        <classes>
+            <class name="Testcases.TC01_Home">
+                <methods>
+                    <include name="testRandomCategoryAndSubcategory"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="ActioninHome3">
+        <classes>
+            <class name="Testcases.TC01_Home">
+                <methods>
+                    <include name="testhoverAndClickRandomFromFirstThreeCategories"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="ActioninHome4">
+        <classes>
+            <class name="Testcases.TC01_Home">
+                <methods>
+                    <include name="testAddtowishlist"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

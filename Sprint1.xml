@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Sprint1">
+    <parameter name="browser" value="chrome"/>
+    <test name="RegisterAndLogin">
+        <classes>
+            <class name="Testcases.TC02_Register"/>
+        </classes>
+    </test>
+    <test name="LoginValid">
+        <classes>
+            <class name="Testcases.TC03_Login">
+                <methods>
+                    <include name="checkloginwithvalidemailandpassword"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="ForgetPassword">
+        <classes>
+            <class name="Testcases.TC03_Login">
+                <methods>
+                    <include name="checkforgetpasswordwithvalidemail"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="SearchProduct">
+        <classes>
+            <class name="Testcases.TC01_Home">
+                <methods>
+                    <include name="SearchForProduct"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
