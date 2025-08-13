@@ -3,8 +3,8 @@
 ### Website Under Test
 **TutorialNinja Demo**
 
-IMAGE
 
+![tutorialsninja logo](logo.jpg)
 URL: https://tutorialsninja.com/demo/
 
 ---
@@ -13,6 +13,7 @@ URL: https://tutorialsninja.com/demo/
 This repository contains an automation framework built for the **TutorialNinja Demo** e-commerce site. The framework covers core functionalities commonly found in online stores such as user registration, login, product search, shopping cart actions, currency switching, and the checkout process.
 
 ---
+## ![Usage Example](run.gif)
 
 ##  Key Features Covered
 
